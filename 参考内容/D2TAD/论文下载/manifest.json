@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-12T13:18:49.871Z",
+  "request": {
+    "topic": "",
+    "title": "D2TAD: Robust Trajectory Anomaly Detection on Incomplete Data via Discrete Diffusion Modeling",
+    "dois": [],
+    "pdf_url": "",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 5.8
+  },
+  "results": [
+    {
+      "title": "D2TAD: Robust Trajectory Anomaly Detection on Incomplete Data via Discrete Diffusion Modeling",
+      "status": "oa_not_found",
+      "err": "no exact Crossref or arXiv title match",
+      "si_requested": false
+    }
+  ]
+}

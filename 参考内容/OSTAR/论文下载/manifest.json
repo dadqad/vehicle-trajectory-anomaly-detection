@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-12T13:19:11.191Z",
+  "request": {
+    "topic": "",
+    "title": "OSTAR: Online Anomalous Sub-trajectory Detection via Topology-Aware Autoregressive Reasoning",
+    "dois": [],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799682.3840683",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 1.1
+  },
+  "results": [
+    {
+      "title": "OSTAR: Online Anomalous Sub-trajectory Detection via Topology-Aware Autoregressive Reasoning",
+      "status": "pdf_fetch_failed",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3799682.3840683",
+      "err": "HTTP 403",
+      "si_requested": false
+    }
+  ]
+}

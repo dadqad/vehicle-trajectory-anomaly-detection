@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-12T13:19:11.205Z",
+  "request": {
+    "topic": "",
+    "title": "Multi-Scale Detection of Anomalous Spatio-Temporal Trajectories in Evolving Trajectory Datasets",
+    "dois": [],
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671874",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 0,
+    "seconds": 1.1
+  },
+  "results": [
+    {
+      "title": "Multi-Scale Detection of Anomalous Spatio-Temporal Trajectories in Evolving Trajectory Datasets",
+      "status": "pdf_fetch_failed",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671874",
+      "err": "HTTP 403",
+      "si_requested": false
+    }
+  ]
+}

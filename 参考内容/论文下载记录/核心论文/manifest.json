@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-12T13:19:01.388Z",
+  "request": {
+    "topic": "",
+    "title": "",
+    "dois": [
+      "10.1145/3637528.3671874",
+      "10.1145/3799682.3840683"
+    ],
+    "pdf_url": "",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 2,
+    "downloaded": 0,
+    "seconds": 37.9
+  },
+  "results": [
+    {
+      "doi": "10.1145/3637528.3671874",
+      "title": "Multi-Scale Detection of Anomalous Spatio-Temporal Trajectories in Evolving Trajectory Datasets",
+      "language": "",
+      "publisher": "ACM",
+      "route": "open_access",
+      "route_reason": "explicit_override",
+      "si_requested": false,
+      "status": "oa_not_found",
+      "provider": "open_access",
+      "oaAssessment": "unknown",
+      "oaChecks": {
+        "pmc": {
+          "checked": true,
+          "pmcid": "",
+          "error": ""
+        },
+        "unpaywall": {
+          "checked": false,
+          "error": "",
+          "is_oa": null
+        },
+        "crossref_license": "https://www.acm.org/publications/policies/copyright_policy#Background"
+      },
+      "oaAttempts": []
+    },
+    {
+      "doi": "10.1145/3799682.3840683",
+      "title": "OSTAR: Online Anomalous Sub-trajectory Detection via Topology-Aware Autoregressive Reasoning",
+      "language": "",
+      "publisher": "ACM",
+      "route": "open_access",
+      "route_reason": "explicit_override",
+      "si_requested": false,
+      "status": "oa_not_found",
+      "provider": "open_access",
+      "oaAssessment": "confirmed_oa",
+      "oaChecks": {
+        "pmc": {
+          "checked": true,
+          "pmcid": "",
+          "error": ""
+        },
+        "unpaywall": {
+          "checked": false,
+          "error": "",
+          "is_oa": null
+        },
+        "crossref_license": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      "oaAttempts": []
+    }
+  ]
+}

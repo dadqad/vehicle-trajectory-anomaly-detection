@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-12T13:18:23.154Z",
+  "request": {
+    "topic": "",
+    "title": "Efficient Model-Agnostic Continual Learning for Next POI Recommendation",
+    "dois": [],
+    "pdf_url": "https://arxiv.org/pdf/2511.08941",
+    "si_requested": false,
+    "language_override": "",
+    "route_override": "open_access",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 6
+  },
+  "results": [
+    {
+      "title": "Efficient Model-Agnostic Continual Learning for Next POI Recommendation",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "参考内容\\GIRAM\\论文下载\\PDFs\\Efficient_Model-Agnostic_Continual_Learning_for_Next_POI_Recommendation.pdf",
+      "bytes": 6044804,
+      "sha256": "10597fdd6f5312f912660937818a82e7c8e72db507dc7a221f962a82e1980d23",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2511.08941",
+      "si_requested": false
+    }
+  ]
+}
