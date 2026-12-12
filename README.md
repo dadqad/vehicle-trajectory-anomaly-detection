@@ -2,6 +2,17 @@
 
 以 SDD（Specification-Driven Development，规格驱动开发）组织研究：先确定可检验的规格，再实现、验证和记录实验。本项目目前提供数据协议、研究规格和可运行的统计基线；尚未提出经过文献验证的创新方法。
 
+**D2TAD 作者训练、预处理与检测代码已收录到 `third_party/D2TAD/`，一次克隆即可获取，无需另行克隆上游。** 原始版本及验证范围见 [来源说明](third_party/D2TAD/UPSTREAM.md)。
+
+## 获取 D2TAD 复现代码
+
+```bash
+git clone https://github.com/dadqad/vehicle-trajectory-anomaly-detection.git
+cd vehicle-trajectory-anomaly-detection/third_party/D2TAD
+```
+
+如果此前已克隆项目，在项目根目录执行 `git pull --ff-only` 后进入 `third_party/D2TAD`。目录中的 `train.py`、`run_detection.py`、`preprocessing/` 和 `configs/` 均为作者源码。详细上游流程见该目录 README；完整 GPU 复现尚待运行。
+
 ## 快速运行
 
 需要 Python >= 3.10，无第三方运行依赖。在项目根目录运行：
@@ -48,4 +59,4 @@ python -m unittest discover -s tests -v
 python -m gps_anomaly demo --output outputs/demo
 ```
 
-上述是当前统计基线的运行入口；GPU 方法尚未实现或验证。云端目标为单卡 RTX 3090 24GB。数据、模型权重、论文 PDF 和第三方仓库副本不随 Git 上传，参考资料说明中的本地附件需按原始来源另行获取。
+上述是当前统计基线的运行入口。D2TAD 作者实现见 `third_party/D2TAD/`，自研 GPU 方法尚未实现，云端训练尚未验证。云端目标为单卡 RTX 3090 24GB。数据、模型权重、论文 PDF 和参考目录中的嵌套仓库副本不随 Git 上传，参考资料说明中的本地附件需按原始来源另行获取。

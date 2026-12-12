@@ -23,3 +23,6 @@ data/processed/*
 *.ckpt
 logs/
 checkpoints/
+/third_party/D2TAD/data/
+/third_party/D2TAD/outputs/
+/third_party/D2TAD/samples/
