@@ -1,6 +1,6 @@
 # Porto 下一轮实施手册
 
-2026-12-13 · 从 [任务清单](../tasks.md) 的 AB-00 开始。目标是在单卡 RTX 3090 上复用一份可核查的冻结模型，先得到可追溯的配对分数，再决定是否值得扩大实验。本文仅描述计划，尚未实现新命令。
+2026-12-13 · 从 [任务清单](../tasks.md) 的 AB-00 开始。目标是在单卡 RTX 3090 上复用一份可核查的冻结模型，先得到可追溯的配对分数，再决定是否值得扩大实验。prepare、views 已完成合成样本试跑，其他命令待实现。
 
 ## 下一次开发的第一批交付
 
@@ -41,7 +41,7 @@ find outputs/porto -type f \( -name '*.pth' -o -path '*/.hydra/config.yaml' \) -
 
 用户日志记录了 Python 3.10.14、PyTorch 2.3.0、CUDA 12.1、3090 24GB。微批 32 配合 PYTORCH_JIT=0 已跑到 step 20。此前批量 512 出现显存不足，另一次验证出现 TorchScript 报错。上述记录只证明短流程可运行，未验证完整训练、断点恢复、检测表现或峰值显存。作者依赖与实际环境差异需写入 manifest。
 
-## 计划命令接口，完成对应任务后才可执行
+## 当前已实现 prepare、views，其余命令待开发
 
 脚本位于仓库根目录下的 experiments/porto_ab/run.py，使用 argparse。约定输入路径相对仓库根目录。prepare 和 views 各建输入目录。replay 或 score 排他创建 attempt，calibrate 对同一 attempt 追加独立校准文件，全部阶段成功后标记 completed。report 只读已完成清单，首次 prepare 创建 run_id，后续按 manifest 校验输入，已完成阶段默认禁止覆盖。以下示例假设已把 CKPT 设为核验后的检查点文件绝对路径。
 
@@ -52,6 +52,11 @@ AB=experiments/porto_ab/run.py
 RUN=outputs/porto_ab/pilot01
 python3 "$AB" prepare --run "$RUN" --input third_party/D2TAD/data/porto/train_data_init.npy --seed 1234
 python3 "$AB" views --run "$RUN" --split validation --sources 32 --seed 2026
+```
+
+以下为后续接口草案，请勿执行。
+
+```bash
 ATTEMPT=seed1234_r01
 python3 "$AB" replay --run "$RUN" --suite diagnostics --case replay --attempt "$ATTEMPT" --checkpoint "$CKPT" --limit 32 --batch-size 8
 CASE=(--run "$RUN" --suite diagnostics --case e01_stability --attempt "$ATTEMPT")

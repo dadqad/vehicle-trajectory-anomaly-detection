@@ -6,7 +6,20 @@
 
 ## 目录与更新范围
 
-以 [S009 目录、单向更新与实验隔离](specs/009-layout-and-updates.md) 为准。三类实验目录已建立，具体配置、算法和防覆盖检查待实现。
+以 [S009 目录、单向更新与实验隔离](specs/009-layout-and-updates.md) 为准。已有 CPU 端试验版数据准备、独占目录和三种基础分组。暂未接入 GPU 回放。
+
+### Porto 数据准备（空闲副本）
+
+在仓库根目录运行，需要 NumPy。仅加载自己生成且可信的 train_data_init.npy，对象数组使用 pickle。按相同网格序列分组，无法保证原行程或车辆隔离。使用同一环境生成和读取切分文件。已存在的阶段拒绝覆盖。
+
+```bash
+python3 experiments/porto_ab/run.py prepare --run outputs/porto_ab/pilot01 --input third_party/D2TAD/data/porto/train_data_init.npy
+python3 experiments/porto_ab/run.py views --run outputs/porto_ab/pilot01 --sources 32
+```
+
+views/ 下的 validation_inputs.jsonl 和 calibration_inputs.jsonl 是可见输入。对应的标签文件仅用于评价。32 限制验证来源数，校准池每个网格序列组取一条。
+
+### 项目结构
 
 ```text
 仓库根目录/
@@ -17,7 +30,7 @@
 │   ├── data/                       云端数据，Git 忽略
 │   └── outputs/                    原实验权重与日志，Git 忽略
 ├── src/gps_anomaly/                统计基线
-│   └── reliability/                计划放 A 校准、B 掩码与公共方法
+│   └── reliability/                切分、配对输入和基础掩码，A 校准待实现
 ├── experiments/porto_ab/           计划放公共入口和以下实验配置
 │   ├── diagnostics/                上游回放、稳定性、可见性
 │   ├── comparison/                 不同方法的对比实验
