@@ -37,6 +37,12 @@ python -m gps_anomaly score --input data/processed/test.csv --model outputs/mode
 
 ## 研究与开发入口
 
+当前主线为 [缺失 GPS 轨迹可靠检测与上下文感知掩码](research/缺失轨迹检测选题核查.md)。下一次开发从 [实施手册](research/Porto下一轮实施手册.md) 的 AB-01 开始。以下均为待实现的研究规格。
+
+- [S006 · A 可靠检测](specs/006-observation-reliability.md)
+- [S007 · B 上下文感知掩码](specs/007-context-masking.md)
+- [S008 · Porto 联合实验](specs/008-porto-ab.md)
+
 - `参考内容/README.md`：已收集参考工作的链接、代码与分析笔记。
 - `specs/001-research.md`：研究范围、假设和验收标准。
 - `specs/002-data-contract.md`：字段、数据质量与切分约束。
