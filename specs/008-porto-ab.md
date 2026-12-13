@@ -46,7 +46,7 @@
 
 ## 输出约定
 
-统一写入 outputs/porto_ab/<run_id>/，已存在则拒绝覆盖。中途失败写失败阶段，可从已核对哈希的上一步开始。
+按 [S009](009-layout-and-updates.md) 分层写入。outputs/porto_ab/<run_id>/ 只存输入清单、split/、views/ 和各类子目录。下表的评分、校准、决策和单次报告位于 <suite>/<case_id>/<attempt_id>/，每次运行独立保存 manifest.json。跨方法汇总写入 reports/<suite>/<report_id>/。E01、E02 属于 diagnostics，E03、E04 属于 ablation。跨方法论文主表属于 comparison。
 
 | 文件 | 必备内容 |
 | --- | --- |

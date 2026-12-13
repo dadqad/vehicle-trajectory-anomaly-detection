@@ -2,7 +2,10 @@
 
 ## 当前迭代 · Porto A+B（2026-12-13）
 
-先读 [实施手册](research/Porto下一轮实施手册.md)，每项完成后附测试或运行记录。第一批止于 AB-04。
+先读 [S009](specs/009-layout-and-updates.md) 与 [实施手册](research/Porto下一轮实施手册.md)，每项完成后附测试或运行记录。第一批止于 AB-04。
+
+- [x] 建立 diagnostics、comparison、ablation 配置目录，约定单向更新和运行产物路径
+- [ ] AB-00 实现路径校验、排他创建、独立重跑与清单校验，按 S009 完成目录隔离测试
 
 - [x] 整理 [研究论证](research/缺失轨迹检测选题核查.md)，定义 [A](specs/006-observation-reliability.md)、[B](specs/007-context-masking.md) 与 [联合实验](specs/008-porto-ab.md)
 - [ ] AB-01 校验来源与已有权重，切分 fit / validation / calibration，验证零交集
